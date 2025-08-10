@@ -1,0 +1,7 @@
+--- Rows with Missing/Null Data ---
+Source File: raw_data.csv
+
+   plant_id plant_name  height_cm  water_level
+3         4       Lily       70.0          NaN
+5         6     Orchid        NaN          5.0
+6         7     Cactus       15.0          NaN

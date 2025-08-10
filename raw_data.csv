@@ -1,0 +1,8 @@
+plant_id,plant_name,height_cm,water_level
+1,Rose,50,10
+2,Tulip,35,8
+3,Daisy,25,7
+4,Lily,70,NaN
+5,Rose,50,10
+6,Orchid,NaN,5
+7,Cactus,15,NaN
